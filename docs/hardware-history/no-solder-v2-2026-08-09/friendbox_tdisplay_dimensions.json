@@ -1,0 +1,66 @@
+{
+  "tin": {
+    "outer_w": 60.0,
+    "outer_h": 88.0,
+    "outer_depth": 18.0,
+    "tinplate_thickness_range": [
+      0.2,
+      0.23
+    ],
+    "window_x_est": 8.2,
+    "window_y_est": 10.6,
+    "window_w_est": 39.6,
+    "window_h_est": 52.3,
+    "note": "C1192-family box is nominally 87-88 x 60 x 18 mm. Window coordinates are photo-derived estimates."
+  },
+  "tdisplay_s3": {
+    "board_assembly_w": 26.3126243465,
+    "board_assembly_h": 61.982208,
+    "board_assembly_depth": 9.88,
+    "lcd_outline_w": 25.95,
+    "lcd_outline_h": 49.87,
+    "lcd_outline_depth": 1.53,
+    "lcd_active_w": 22.7,
+    "lcd_active_h": 42.72,
+    "lcd_outline_top_offset": 7.862208,
+    "antenna_zone_h_est": 7.8,
+    "note": "Assembly and LCD solid bounds are calculated from LILYGO's official STEP. Antenna zone is a conservative visual zone, not a CAD solid."
+  },
+  "recommended_layout": {
+    "tdisplay": {
+      "x": 16.84368782675,
+      "y": 9.0,
+      "w": 26.3126243465,
+      "h": 61.982208,
+      "z_depth": 9.88
+    },
+    "lcd_outline": {
+      "x": 17.025,
+      "y": 16.862208,
+      "w": 25.95,
+      "h": 49.87
+    },
+    "lcd_active": {
+      "x": 18.65,
+      "y": 20.437208,
+      "w": 22.7,
+      "h": 42.72
+    },
+    "antenna_zone": {
+      "x": 16.84368782675,
+      "y": 9.0,
+      "w": 26.3126243465,
+      "h": 7.8
+    },
+    "button_zone": {
+      "x": 16.84368782675,
+      "y": 63.5,
+      "w": 26.3126243465,
+      "h": 6.0
+    },
+    "usb_connector_edge": {
+      "x": 30.0,
+      "y": 70.982208
+    }
+  }
+}

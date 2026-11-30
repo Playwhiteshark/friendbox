@@ -1,0 +1,63 @@
+{
+  "enclosure": {
+    "outer_w": 60.0,
+    "outer_h": 88.0,
+    "outer_depth": 18.0,
+    "inner_x": 1.5,
+    "inner_y": 1.5,
+    "inner_w": 57.0,
+    "inner_h": 85.0,
+    "inner_depth_est": 16.0,
+    "material": "tinplate (likely C1192-style USB presentation tin)"
+  },
+  "window": {
+    "clear_x": 8.2,
+    "clear_y": 10.6,
+    "clear_w": 39.6,
+    "clear_h": 52.3,
+    "recess_x": 5.5,
+    "recess_y": 8.3,
+    "recess_w": 44.6,
+    "recess_h": 57.1,
+    "note": "Photo-derived estimate; verify with ruler before final adhesive/drilling."
+  },
+  "breadboard": {
+    "w": 55.0,
+    "h": 82.0,
+    "depth": 8.8,
+    "note": "Typical 400-point half breadboard; edit to your measured board."
+  },
+  "tft_xiitia_154": {
+    "w": 32.0,
+    "h": 43.7,
+    "depth": 2.58,
+    "visible_w": 29.72,
+    "visible_h": 30.12,
+    "active_w": 27.72,
+    "active_h": 27.72
+  },
+  "xiao_esp32s3": {
+    "w": 17.8,
+    "h": 21.0,
+    "low_profile_depth_est": 5.0,
+    "header_mounted_depth_est": 6.7,
+    "note": "Board plan dimensions are official. Z heights are conservative layout estimates; measure the delivered board/header stack."
+  },
+  "antenna_fpc_a02": {
+    "w": 37.4,
+    "h": 17.5,
+    "depth": 0.3,
+    "coax_len": 65.0
+  },
+  "tact_button": {
+    "w": 6.0,
+    "h": 6.0,
+    "body_depth_est": 5.0,
+    "actuator_hole_start": 4.0
+  },
+  "usb_notch": {
+    "w_start": 11.0,
+    "h_start": 5.0,
+    "note": "Start undersize and file to the actual USB-C plug; not a finished dimension."
+  }
+}
