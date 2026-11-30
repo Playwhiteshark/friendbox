@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<style>
+text{font-family:Arial,sans-serif;fill:#17212b}
+.title{font-size:28px;font-weight:700}
+.h{font-size:20px;font-weight:700}
+.t{font-size:16px}
+.small{font-size:13px}
+.box{fill:#f7f9fb;stroke:#34495e;stroke-width:2}
+.wire{fill:none;stroke-width:3}
+.pwr{stroke:#e63946}.gnd{stroke:#222}.sig{stroke:#277da1}.btn{stroke:#f4a261}
+</style>
+<text x="45" y="45" class="title">FriendBox electrical wiring — XIAO ESP32-S3 + 1.54&quot; ST7789 + one button</text>
+
+<rect x="70" y="120" width="360" height="500" rx="20" class="box"/>
+<text x="115" y="160" class="h">Seeed XIAO ESP32-S3</text>
+<text x="110" y="205" class="t">3V3</text><circle cx="390" cy="200" r="5"/>
+<text x="110" y="245" class="t">GND</text><circle cx="390" cy="240" r="5"/>
+<text x="110" y="305" class="t">D8 / GPIO7 — SPI SCK</text><circle cx="390" cy="300" r="5"/>
+<text x="110" y="345" class="t">D10 / GPIO9 — SPI MOSI</text><circle cx="390" cy="340" r="5"/>
+<text x="110" y="385" class="t">D1 / GPIO2 — TFT CS</text><circle cx="390" cy="380" r="5"/>
+<text x="110" y="425" class="t">D2 / GPIO3 — TFT RST</text><circle cx="390" cy="420" r="5"/>
+<text x="110" y="465" class="t">D3 / GPIO4 — TFT DC</text><circle cx="390" cy="460" r="5"/>
+<text x="110" y="525" class="t">D4 / GPIO5 — button input</text><circle cx="390" cy="520" r="5"/>
+<text x="110" y="575" class="small">USB-C: power + programming + OTA recovery</text>
+
+<rect x="760" y="105" width="340" height="430" rx="20" class="box"/>
+<text x="825" y="145" class="h">1.54&quot; ST7789 TFT</text>
+<text x="810" y="200" class="t">VCC</text><circle cx="780" cy="195" r="5"/>
+<text x="810" y="235" class="t">BL</text><circle cx="780" cy="230" r="5"/>
+<text x="810" y="270" class="t">GND</text><circle cx="780" cy="265" r="5"/>
+<text x="810" y="320" class="t">SCL / SCK</text><circle cx="780" cy="315" r="5"/>
+<text x="810" y="355" class="t">SDA / MOSI</text><circle cx="780" cy="350" r="5"/>
+<text x="810" y="390" class="t">CS</text><circle cx="780" cy="385" r="5"/>
+<text x="810" y="425" class="t">RST</text><circle cx="780" cy="420" r="5"/>
+<text x="810" y="460" class="t">DC</text><circle cx="780" cy="455" r="5"/>
+
+<line x1="390" y1="200" x2="780" y2="195" class="wire pwr"/>
+<line x1="390" y1="200" x2="650" y2="200" class="wire pwr"/><line x1="650" y1="200" x2="650" y2="230" class="wire pwr"/><line x1="650" y1="230" x2="780" y2="230" class="wire pwr"/>
+<line x1="390" y1="240" x2="780" y2="265" class="wire gnd"/>
+<line x1="390" y1="300" x2="780" y2="315" class="wire sig"/>
+<line x1="390" y1="340" x2="780" y2="350" class="wire sig"/>
+<line x1="390" y1="380" x2="780" y2="385" class="wire sig"/>
+<line x1="390" y1="420" x2="780" y2="420" class="wire sig"/>
+<line x1="390" y1="460" x2="780" y2="455" class="wire sig"/>
+
+<rect x="780" y="590" width="220" height="100" rx="15" class="box"/>
+<text x="830" y="625" class="h">Momentary button</text>
+<circle cx="800" cy="655" r="5"/><circle cx="980" cy="655" r="5"/>
+<line x1="390" y1="520" x2="650" y2="520" class="wire btn"/><line x1="650" y1="520" x2="650" y2="655" class="wire btn"/><line x1="650" y1="655" x2="800" y2="655" class="wire btn"/>
+<line x1="980" y1="655" x2="1060" y2="655" class="wire gnd"/><line x1="1060" y1="655" x2="1060" y2="560" class="wire gnd"/>
+<text x="70" y="710" class="small">Firmware: pinMode(D4, INPUT_PULLUP). No external button resistor required. TFT MISO is not needed.</text>
+</svg>
